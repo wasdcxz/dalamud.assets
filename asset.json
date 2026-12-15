@@ -107,6 +107,11 @@
             "Hash": "ADA0C94B92ACCBB7FAE799FE500DB986E923A623"
         },
         {
+            "Url": "https://raw.githubusercontent.com/wasdcxz/dalamud.assets/main/UIRes/badgeAtlasV2.png",
+            "FileName": "UIRes/badgeAtlasV2.png",
+            "Hash": "F1CC8E0BA40DA61E2A343EFDE316391661B5ABCB"
+        },
+        {
             "Url": "https://raw.githubusercontent.com/wasdcxz/dalamud.assets/main/UIRes/NotoSansCJK-Medium.ttc",
             "FileName": "UIRes/NotoSansCJK-Medium.ttc",
             "Hash": "32D8A300209C1F8C2AC5BCA1078AAE26870861B7"
